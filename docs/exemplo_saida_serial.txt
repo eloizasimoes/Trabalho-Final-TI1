@@ -1,0 +1,35 @@
+# EXEMPLO DE SAIDA - SIMULACAO NO COMPUTADOR (nao e medicao em hardware)
+# Codigo real compilado com stubs do Arduino; entradas dos sensores definidas pelo cenario.
+# Trecho: cenario 1 (agua ideal, 1 obstaculo)
+
+>>> Teste iniciado (10 s)
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+T=24.8 pH=7.0 Luz=70%
+=== RELATORIO DO CICLO ===
+Temperatura media: 24.8 C  (34 pts)
+pH medio: 7.0  (33 pts)
+Claridade media: 70 %  (33 pts)
+Obstaculos desviados: 1
+RESULTADO: IDEAL para a vida aquatica
+PONTOS DO CICLO: 100/100
+Nivel 1 - Plancton | XP 100
+** ENTROU NO RANKING: 1o lugar **
+Envie S (ou aperte o botao) para novo teste.
