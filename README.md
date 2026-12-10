@@ -1,4 +1,4 @@
-# Drone Anfíbio Charmosa
+# Drone Anfíbio da Penelope Charmosa
 
 Monitoramento ecológico gamificado de água doce com Arduino Uno.
 Projeto Integrador (P4) - TI I Programação 2026/2 - PUC Minas (ICEI, Ciência da Computação).
@@ -9,12 +9,12 @@ Projeto Integrador (P4) - TI I Programação 2026/2 - PUC Minas (ICEI, Ciência 
 Um drone anfíbio de baixo custo que navega por ciclos de 10 s, desvia de obstáculos com ultrassônico e mede **temperatura**, **pH** (simulado por potenciômetro) e **claridade** (LDR) da água. Compara as médias com as faixas ideais para vida em água doce, sinaliza o resultado por LED RGB e buzzer e envia um relatório ao **celular por Bluetooth**. A experiência é **gamificada**: pontos, níveis, metas e ranking.
 
 ## Equipe
-Eloiza Simões Fernandes, Maria Luiza de Menezes e Sarah Martins Pedrosa.
+Eloiza Simões Fernandes, Lívia Eduarda Aquino, Maria Luiza de Menezes e Sarah Martins Pedrosa.
 
 ## Links
 - Pitch (vídeo até 3 min): [PREENCHER: link]
 - Demonstração (vídeo): [PREENCHER: link]
-- Simulação no Tinkercad: https://www.tinkercad.com/things/8evyM2tqPzk-projeto-ods-drone-anfibio?sharecode=_bxiRNIrN5LpTmq8nMUAjLwFuIl9ldvuZkxWNGF5_yA
+- Simulação no Tinkercad: https://www.tinkercad.com/things/cDZJ3SxA7iu-projeto-4-drone-anfibio?sharecode=G9sy6NmZdEry7OIyBZxjRh0ng9sHqU5_K2j_Fk7QjcA
 
 ## Estrutura do repositório
 ```
