@@ -3,7 +3,7 @@
 Monitoramento ecológico gamificado de água doce com Arduino Uno.
 Projeto Integrador (P4) - TI I Programação 2026/2 - PUC Minas (ICEI, Ciência da Computação).
 
-**ODS:** 6 (água potável e saneamento), 14 (vida na água), 15 (vida terrestre), 5 (igualdade de gênero) e 10 (redução das desigualdades).
+**ODS:** 6 (água potável e saneamento), 14 (vida na água), 15 (vida terrestre) e 5 (igualdade de gênero).
 
 ## O que é
 Um drone anfíbio de baixo custo que navega por ciclos de 10 s, desvia de obstáculos com ultrassônico e mede **temperatura**, **pH** (simulado por potenciômetro) e **claridade** (LDR) da água. Compara as médias com as faixas ideais para vida em água doce, sinaliza o resultado por LED RGB e buzzer e envia um relatório ao **celular por Bluetooth**. A experiência é **gamificada**: pontos, níveis, metas e ranking.
@@ -60,7 +60,7 @@ Cuidados: divisor de tensão (ex.: 1 kΩ + 2 kΩ) entre o TX do Arduino (D12) e 
 | Saída analógica (PWM) | Motor (D5/D6) e LED azul (D9) |
 | 2 saídas digitais | LEDs verde e vermelho, buzzer |
 | Gamificação (3+) | Pontos, níveis, metas, ranking (`gamificacao.cpp`) |
-| ODS | 6, 14, 15, 5 e 10 |
+| ODS | 6, 14, 15 e 5 |
 | Celular (Bluetooth) | `bluetooth.cpp` |
 | Filtragem e calibração | `filtro.cpp`, `calibracao.cpp`, `sensores.cpp` |
 | Código modular | 8 módulos .h/.cpp + `config.h` |
