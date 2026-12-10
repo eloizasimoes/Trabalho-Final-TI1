@@ -1,13 +1,17 @@
-#include "calibracao.h"
+// ---------------------------------------------------------------------
+// CALIBRACAO - valor = bruto * ganho + offset
+// ---------------------------------------------------------------------
+float calTempGanho = 1.0, calTempOffset = 0.0;
+float calPhGanho   = 14.0 / 1023.0, calPhOffset = 0.0;
 
-float aplicarCalibracao(float bruto, const Calibracao &c) {
-  return bruto * c.ganho + c.offset;
+float aplicarCalibracao(float bruto, float ganho, float offset) {
+  return bruto * ganho + offset;
 }
 
-Calibracao calibrarDoisPontos(float brutoA, float refA, float brutoB, float refB) {
-  Calibracao c;
+// Calibracao por dois pontos de referencia: (brutoA -> refA) e (brutoB -> refB).
+void calibrarDoisPontos(float brutoA, float refA, float brutoB, float refB,
+                        float &ganho, float &offset) {
   float dBruto = brutoB - brutoA;
-  c.ganho  = (dBruto == 0) ? 1.0 : (refB - refA) / dBruto;
-  c.offset = refA - brutoA * c.ganho;
-  return c;
+  ganho  = (dBruto == 0) ? 1.0 : (refB - refA) / dBruto;
+  offset = refA - brutoA * ganho;
 }
