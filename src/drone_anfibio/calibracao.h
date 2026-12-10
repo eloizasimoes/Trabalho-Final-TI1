@@ -1,19 +1,17 @@
-/* calibracao.h - Correcao linear de leituras: valor = bruto * ganho + offset. */
-#ifndef CALIBRACAO_H
-#define CALIBRACAO_H
+// ---------------------------------------------------------------------
+// CALIBRACAO - valor = bruto * ganho + offset
+// ---------------------------------------------------------------------
+float calTempGanho = 1.0, calTempOffset = 0.0;
+float calPhGanho   = 14.0 / 1023.0, calPhOffset = 0.0;
 
-#include <Arduino.h>
+float aplicarCalibracao(float bruto, float ganho, float offset) {
+  return bruto * ganho + offset;
+}
 
-struct Calibracao {
-  float ganho;
-  float offset;
-};
-
-// Aplica a calibracao a uma leitura bruta.
-float aplicarCalibracao(float bruto, const Calibracao &c);
-
-// Calibracao por dois pontos de referencia (ex.: duas solucoes tampao de pH,
-// ou dois termometros de referencia): (brutoA -> refA) e (brutoB -> refB).
-Calibracao calibrarDoisPontos(float brutoA, float refA, float brutoB, float refB);
-
-#endif
+// Calibracao por dois pontos de referencia: (brutoA -> refA) e (brutoB -> refB).
+void calibrarDoisPontos(float brutoA, float refA, float brutoB, float refB,
+                        float &ganho, float &offset) {
+  float dBruto = brutoB - brutoA;
+  ganho  = (dBruto == 0) ? 1.0 : (refB - refA) / dBruto;
+  offset = refA - brutoA * ganho;
+}
