@@ -3,7 +3,7 @@
  *  DRONE ANFIBIO - Monitoramento Ecologico de Agua Doce Gamificado
  *  Projeto Integrador P4 - TI I Programacao 2026/2 - PUC Minas
  * =====================================================================
- *  ODS: 6, 14, 15, 5 e 10.
+ *  ODS: 6, 14, 15 e 5.
  *
  *  Fluxo: ESPERA -> TESTANDO (10 s) -> RESULTADO
  *         (botao ou 'S' no Monitor Serial reinicia o teste)
