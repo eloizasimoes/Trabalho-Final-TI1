@@ -26,7 +26,6 @@ docs/proposta_mvp.pdf  proposta de produto (1 página)
 docs/pitch_roteiro.md  roteiro do pitch de 3 minutos
 docs/exemplo_saida_serial.txt  exemplo de saída (simulação no computador)
 fotos/                 fotos do protótipo e esquemático exportado
-videos/                vídeos (ou links no README)
 ```
 
 ## Como rodar
