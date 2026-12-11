@@ -13,7 +13,7 @@ Eloiza Simões Fernandes, Lívia Eduarda Aquino, Maria Luiza de Menezes e Sarah 
 
 ## Links
 - Pitch (vídeo até 3 min): [PREENCHER: link]
-- Demonstração (vídeo): [PREENCHER: link]
+- Demonstração (vídeo): https://youtu.be/wdshkJxoEWY
 - Simulação no Tinkercad: https://www.tinkercad.com/things/cDZJ3SxA7iu-projeto-4-drone-anfibio?sharecode=G9sy6NmZdEry7OIyBZxjRh0ng9sHqU5_K2j_Fk7QjcA
 
 ## Estrutura do repositório
