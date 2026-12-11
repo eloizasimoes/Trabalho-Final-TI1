@@ -12,7 +12,7 @@ Um drone anfíbio de baixo custo que navega por ciclos de 10 s, desvia de obstá
 Eloiza Simões Fernandes, Lívia Eduarda Aquino, Maria Luiza de Menezes e Sarah Martins Pedrosa.
 
 ## Links
-- Pitch (vídeo até 3 min): [PREENCHER: link]
+- Pitch (vídeo até 3 min): https://youtu.be/RYR_RwoPJXY
 - Demonstração (vídeo): https://youtu.be/wdshkJxoEWY
 - Simulação no Tinkercad: https://www.tinkercad.com/things/cDZJ3SxA7iu-projeto-4-drone-anfibio?sharecode=G9sy6NmZdEry7OIyBZxjRh0ng9sHqU5_K2j_Fk7QjcA
 
